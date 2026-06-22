@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 'https://github.com/example/gitops-repo.git'
+    repoURL: 'https://github.com/Bhumika2708/aks-gitops-pipeline-lab.git'
     targetRevision: HEAD
     path: apps/nginx
   destination:
