@@ -1,0 +1,6 @@
+apiVersion: v2
+name: enterprise-nginx
+description: Enterprise GitOps NGINX Deployment
+type: application
+version: 1.0.0
+appVersion: "1.25"
